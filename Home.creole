@@ -1,0 +1,24 @@
+Welcome to the 3danim wiki!
+
+If you always wanted to add animated models to your code but were afraid of all the complex 3d model formats etc.. you know the ones which make you do all kinds of silly tricks just to get the object loaded. This project intends to be a solution for that. 
+
+Each Model has a couple of Actions defined
+Each Action has a couple of KeyFrames
+Each KeyFrame has frame number and Vertices.
+And We have the face indices to draw the faces using above Vertices.
+
+KeyFrame animation doesn't get any easier :)
+
+= ToDo = 
+Here are some tasks that are still to be done.
+
+  * Modify Blender Exporter to do error checking while exporting.
+  * Update the model format to include Texture information?
+
+
+= Project Using 3dAnim =
+Here is a list of some projects using 3dAnim
+  * http://pyweek.org/e/ThEdA_P10/
+
+
+Original Project for 3danim from [http://code.google.com/p/3danim/](http://code.google.com/p/3danim/). 
