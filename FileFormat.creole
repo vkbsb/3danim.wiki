@@ -1,0 +1,81 @@
+#summary This page explains the 3danim file format.
+
+= Introduction =
+3danim file format is just plain ascii text. To emphasize  this, we generally use .txt extension. The users ofcourse can use any thing they like. The next section explains the file format.
+
+Note that this model is only for *triangulated models*, This same method/format can be used for Quads as well but it is better to use triangles, If you ever want to port to OpenGLES.
+
+= Details =
+{{{
+[numverts] [numfaces] [num actions]
+indx1 indx2 index3
+u1 v1
+u2 v2
+u3 v3
+...
+... //numfaces times
+[anim_name1] [num key frames]
+[frame num1]
+x y z 
+... 
+... //numverts times
+[frame num2]
+x y z
+...
+... //numverts times
+
+.....
+.... //num key frames
+[anim_name2] [num keyframes]
+[frame num1]
+x y z 
+... 
+... //numverts times
+[frame num2]
+x y z
+...
+... //numverts times
+
+.....
+.... //num key frames
+
+......
+...... //num actions times.
+}}}
+
+= Example =
+A simple example model file with two faces, two animations each with two keyframes
+{{{
+4 2 2
+0 1 2 
+0.006 0.415
+0.006 0.008
+1.002 0.415
+1 3 2 
+0.006 0.008
+1.002 0.008
+1.002 0.415
+idle 2
+1
+1.679 1.679 0.031
+1.679 -1.679 0.031
+-1.679 -1.679 0.031
+-1.679 1.679 0.031
+5
+1.679 1.679 0.019
+1.679 -1.679 0.019
+-1.679 -1.679 0.019
+-1.679 1.679 0.019
+jump 2
+1
+1.679 1.679 0.031
+1.679 -1.679 0.031
+-2.679 -1.679 0.031
+-2.679 1.679 0.031
+10
+2.679 1.679 0.019
+2.679 -1.679 0.019
+-2.679 -1.679 0.019
+-2.679 1.679 0.019
+
+}}}
